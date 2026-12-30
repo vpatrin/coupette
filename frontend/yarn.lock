@@ -2547,9 +2547,9 @@ hermes-parser@^0.25.1:
     hermes-estree "0.25.1"
 
 hono@>=4.12.27:
-  version "4.13.23"
-  resolved "https://registry.yarnpkg.com/hono/-/hono-4.13.23.tgz#de26c7b53684a338cf688046f5db346cf8da3432"
-  integrity sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==
+  version "5.0.6"
+  resolved "https://registry.yarnpkg.com/hono/-/hono-5.0.6.tgz#0d9cb5f0e9e35046a2ba473c47151049eff8ed9d"
+  integrity sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ==
 
 html-encoding-sniffer@^6.0.0:
   version "6.0.0"
